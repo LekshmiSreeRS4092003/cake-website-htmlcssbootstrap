@@ -1,0 +1,50 @@
+.nav{
+    position:relative;
+}
+.navbar .navbar-brand{
+    color:antiquewhite;
+}
+.btnright{
+    position: absolute;
+    right:60px;
+}
+.searchbox{
+    width:500px  !important;
+    height: 40px;
+}
+#home .img-fluid{
+    object-fit: cover;
+}
+#about{
+    background:linear-gradient(rgb(0, 119, 255),violet);
+}
+#contact .form-control{
+    padding:10px;
+    margin:10px;
+}
+#contact .btn{
+    margin: 10px;
+}
+footer{
+    height:200px;
+    width:100%;
+    color:antiquewhite;
+    background-color: blue;
+    margin-top: 15px;
+}
+
+footer h2{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+
+#contact .cont{
+    padding-top:50px;
+    padding-bottom: 50px;
+}
+.just{
+    text-align: justify;
+}
